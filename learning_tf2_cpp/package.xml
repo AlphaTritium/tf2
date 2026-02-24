@@ -3,8 +3,8 @@
 <package format="3">
   <name>learning_tf2_cpp</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
-  <maintainer email="rc3@todo.todo">rc3</maintainer>
+  <description>Learning tf2 with rclcpp</description>
+  <maintainer email="3978105132@qq.com">qq</maintainer>
   <license>Apache-2.0</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
