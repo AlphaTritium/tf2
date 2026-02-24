@@ -78,6 +78,8 @@ private:
     
     // broadcasts static transformation with sendTransform(), taking TransformStamped message as an argument
     tf_static_broadcaster_->sendTransform(t);
+
+    RCLCPP_INFO(this->get_logger(), "Published static transform from world to %s", transformation[1]);
   }
   
   // shared pointer to a StaticTransformBroadcaster object, used to broadcast the static transformation
